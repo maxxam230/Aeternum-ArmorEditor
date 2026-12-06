@@ -1,0 +1,47 @@
+{
+	"schemaVersion": 1,
+	"id": "aeternum-armoreditor",
+	"version": "${version}",
+	"name": "Aeternum Armor Editor",
+	"description": "Sneak + right-click an armor stand with an empty hand to pose it in a vanilla-style editor. No commands or operator status needed. Install on both client and server.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/aeternum-armoreditor/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.aeternum_armoreditor.AeternumArmorEditor"
+		],
+		"client": [
+			"com.example.aeternum_armoreditor.client.AeternumArmorEditorClient"
+		],
+		"fabric-datagen": [
+			"com.example.aeternum_armoreditor.client.AeternumArmorEditorDataGenerator"
+		],
+		"modmenu": [
+			"com.example.aeternum_armoreditor.client.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"aeternum-armoreditor.mixins.json",
+		{
+			"config": "aeternum-armoreditor.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

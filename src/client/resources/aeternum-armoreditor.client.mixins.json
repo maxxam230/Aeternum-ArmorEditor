@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.example.aeternum_armoreditor.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractButtonMixin",
+		"AbstractScrollAreaMixin",
+		"AbstractSliderButtonMixin",
+		"EditBoxMixin",
+		"EntityRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

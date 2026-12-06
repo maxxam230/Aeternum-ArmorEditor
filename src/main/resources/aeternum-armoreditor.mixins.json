@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.example.aeternum_armoreditor.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ArmorStandAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

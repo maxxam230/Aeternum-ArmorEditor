@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "aeternum-armoreditor-gametest",
+	"version": "1.0.0",
+	"name": "Aeternum Armor Editor client game tests",
+	"environment": "client",
+	"license": "All-Rights-Reserved",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"com.example.aeternum_armoreditor.gametest.ArmorEditorClientGameTest"
+		]
+	},
+	"depends": {
+		"aeternum-armoreditor": "*"
+	}
+}
