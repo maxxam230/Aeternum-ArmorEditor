@@ -2,6 +2,15 @@
 
 A vanilla-style armor stand editor for Fabric (Minecraft 26.3). It needs no commands and no operator status.
 
+![Editor](docs/editor.png)
+
+**Requirements**
+- Minecraft 26.3
+- Fabric Loader 0.20.1+
+- Fabric API
+- ModMenu (optional, adds a config button)
+- Install on both the client and the server
+
 ## How to use
 
 **Sneak + right-click** an armor stand with an **empty main hand**. While you sneak and look at a stand, a hint in the action bar reminds you. The first time you open the editor, a short tour shows you around. Press **F1** (or the **?** button) at any time for the full in-game guide.
@@ -88,3 +97,9 @@ This file remembers your editor style (`editorStyle`: `CLASSIC` or `MODERN`), la
 Install the mod on **both the client and the server**, together with Fabric API. Each side falls back to plain vanilla behavior when the other side doesn't have the mod.
 
 Language: English.
+
+## Bug reports
+Please report bugs on the [GitHub issue tracker](https://github.com/maxxam230/Aeternum-ArmorEditor/issues).
+
+## License
+MIT, see [LICENSE](LICENSE).

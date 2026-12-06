@@ -32,10 +32,6 @@ fabricApi {
 		eula = true
 		clearRunDirectory = true
 	}
-	configureDataGeneration {
-		client = true
-		modId = "aeternum-armoreditor"
-	}
 }
 
 dependencies {

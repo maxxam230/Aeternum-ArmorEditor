@@ -7,7 +7,7 @@
 	"license": "All-Rights-Reserved",
 	"entrypoints": {
 		"fabric-client-gametest": [
-			"com.example.aeternum_armoreditor.gametest.ArmorEditorClientGameTest"
+			"io.github.maxxam230.aeternum_armoreditor.gametest.ArmorEditorClientGameTest"
 		]
 	},
 	"depends": {

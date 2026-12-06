@@ -101,5 +101,12 @@ To do, in this order:
   - optional: share a pose as text, view buttons (Front/Side/Back), library search and favourites
 - [ ] C12. A final full tester run at every GUI scale, then the user's in-game checklist (A-tasks).
 
+### Resume here (2026-12-06)
+- C5 is done and was game-tested (17/17). Release 1.0.0 prep is done: the package is renamed to `io.github.maxxam230.aeternum_armoreditor`, MIT license, metadata, README, and store text in `docs/modrinth.md`.
+- Still open:
+  - A full tester run. It includes the new `dedicated()` step in the gametest, which has **not been compiled yet**.
+  - Add `docs/editor.png`: README links it, but the file is missing. Use a Modern gs2 screenshot.
+  - Then C6–C12.
+
 ### B. Housekeeping
 - [ ] B1. Commit the work on a new branch (the current branch is `master`; the main branch is `main`). Only when the user asks.

@@ -5,27 +5,25 @@
 	"name": "Aeternum Armor Editor",
 	"description": "Sneak + right-click an armor stand with an empty hand to pose it in a vanilla-style editor. No commands or operator status needed. Install on both client and server.",
 	"authors": [
-		"Me!"
+		"maxxam230"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/maxxam230/Aeternum-ArmorEditor",
+		"sources": "https://github.com/maxxam230/Aeternum-ArmorEditor",
+		"issues": "https://github.com/maxxam230/Aeternum-ArmorEditor/issues"
 	},
-	"license": "All-Rights-Reserved",
+	"license": "MIT",
 	"icon": "assets/aeternum-armoreditor/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.aeternum_armoreditor.AeternumArmorEditor"
+			"io.github.maxxam230.aeternum_armoreditor.AeternumArmorEditor"
 		],
 		"client": [
-			"com.example.aeternum_armoreditor.client.AeternumArmorEditorClient"
-		],
-		"fabric-datagen": [
-			"com.example.aeternum_armoreditor.client.AeternumArmorEditorDataGenerator"
+			"io.github.maxxam230.aeternum_armoreditor.client.AeternumArmorEditorClient"
 		],
 		"modmenu": [
-			"com.example.aeternum_armoreditor.client.ModMenuIntegration"
+			"io.github.maxxam230.aeternum_armoreditor.client.ModMenuIntegration"
 		]
 	},
 	"mixins": [
@@ -39,7 +37,7 @@
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",
 		"java": ">=25",
-		"fabric-api": "*"
+		"fabric-api": ">=0.169.0"
 	},
 	"suggests": {
 		"modmenu": "*"

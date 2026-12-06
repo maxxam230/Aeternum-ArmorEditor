@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "com.example.aeternum_armoreditor.client.mixin",
+	"package": "io.github.maxxam230.aeternum_armoreditor.client.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"AbstractButtonMixin",
