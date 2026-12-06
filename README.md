@@ -93,6 +93,8 @@ Features you turn off appear greyed out in the editor, with the tooltip "Disable
 ### Client config: `config/aeternum-armoreditor-client.json`
 This file remembers your editor style (`editorStyle`: `CLASSIC` or `MODERN`), last selected part, preview angle, zoom, dock position and symmetry setting. It also has switches for the action-bar hint (`showHint`), the tips strip (`showHints`), the invisible-stand outline (`outlineInvisible`), the library hover preview (`libraryHoverPreview`), animations in the Modern style (`animations`) and the UI sounds (all also in the in-game ⚙ settings), your recent poses, and records whether you've seen the tour.
 
+**Full user guide:** [docs/USER_GUIDE.md](docs/USER_GUIDE.md)
+
 ## Installation
 Install the mod on **both the client and the server**, together with Fabric API. Each side falls back to plain vanilla behavior when the other side doesn't have the mod.
 

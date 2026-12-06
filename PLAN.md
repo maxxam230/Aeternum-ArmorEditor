@@ -107,6 +107,9 @@ To do, in this order:
   - A full tester run. It includes the new `dedicated()` step in the gametest, which has **not been compiled yet**.
   - Add `docs/editor.png`: README links it, but the file is missing. Use a Modern gs2 screenshot.
   - Then C6–C12.
+- The user guide is in `docs/USER_GUIDE.md`, linked from the README. Keep it in sync with new features.
+- The repo is https://github.com/maxxam230/Aeternum-ArmorEditor (public). `gh` is at `C:\Program Files\GitHub CLI\gh.exe`.
+- The old design plan (Steps 1–6: lock icons, card armor, selective copy/paste, block props, height guide, QoL ideas) matches C6–C11 above.
 
 ### B. Housekeeping
 - [ ] B1. Commit the work on a new branch (the current branch is `master`; the main branch is `main`). Only when the user asks.
